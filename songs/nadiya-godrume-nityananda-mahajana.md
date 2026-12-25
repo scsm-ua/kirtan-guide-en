@@ -2,6 +2,7 @@
 page: 127
 first_line: nadīyā-godrume nityānanda mahājana
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-05-04
 ---
 
 # Ājñā-Ṭahal

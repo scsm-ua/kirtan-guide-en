@@ -2,6 +2,7 @@
 page: 172
 first_line: duṣṭa mana! tumi kisera vaiṣṇava?
 author: Śrīla Bhakti Siddhānta Saraswatī Ṭhākur
+lastmod: 2024-02-11
 ---
 
 # Vaiṣṇava Ke?

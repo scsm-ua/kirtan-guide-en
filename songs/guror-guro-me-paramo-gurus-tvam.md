@@ -2,6 +2,7 @@
 page: 308
 first_line: guror guro me paramo gurus tvaṁ
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
+lastmod: 2024-02-16
 ---
 
 # Śrī Śrīmad Gaura-Kiśora-

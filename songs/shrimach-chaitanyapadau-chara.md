@@ -2,6 +2,7 @@
 page: 316
 first_line: śrīmach-chaitanyapādau chara
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
+lastmod: 2024-02-10
 ---
 
 # Śrīmad Rūpa-pada-rajaḥ Prārthanā Daśakam

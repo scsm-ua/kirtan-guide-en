@@ -2,6 +2,7 @@
 page: 68
 first_line: bhaja bhakata-vatsala śrī-gaurahari
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-04
 ---
 
 # Śrī Bhog Ārati Gīti

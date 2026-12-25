@@ -1,6 +1,7 @@
 ---
 author: Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj
 first_line: pūjya śrī-guru-varga-vandita
+lastmod: 2025-11-07
 ---
 
 # Śrila Bhakti Nirmal Āchārya Mahārāj

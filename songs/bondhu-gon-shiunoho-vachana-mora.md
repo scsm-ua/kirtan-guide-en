@@ -2,6 +2,7 @@
 page: 232
 first_line: bondhu-goṇ! śunoho vachana mora
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2026-04-07
 ---
 
 # Śrī Śikṣāṣṭakam

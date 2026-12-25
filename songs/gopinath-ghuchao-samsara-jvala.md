@@ -2,6 +2,7 @@
 page: 202
 first_line: gopīnāth, ghuchāo saṁsāra-jvālā
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-03
 ---
 
 # Nivedana

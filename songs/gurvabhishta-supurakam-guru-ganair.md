@@ -2,6 +2,7 @@
 page: 12
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 first_line: gurvābhīṣṭa-supūrakaṁ guru-gaṇair
+lastmod: 2024-02-03
 ---
 
 # Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj

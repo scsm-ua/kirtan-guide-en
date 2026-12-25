@@ -2,6 +2,7 @@
 page: 22
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: sakala vaiṣṇava-pade mora namaskāra
+lastmod: 2024-01-28
 ---
 
 # Prayers to the Vaiṣṇavas

@@ -1,6 +1,7 @@
 ---
 first_line: āchārya-varyaṁ gaura-dhāma-niṣṭhaṁ
 no-author: 1
+lastmod: 2025-11-04
 ---
 
 # Śrīla Bhakti Rañjan Madhusūdana Mahārāj

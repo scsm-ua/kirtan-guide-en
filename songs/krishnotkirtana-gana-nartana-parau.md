@@ -2,6 +2,7 @@
 page: 162
 first_line: kṛṣṇotkīrtana-gāna-nartana-parau
 author: Śrīla Śrīnivās Āchārya
+lastmod: 2024-02-07
 ---
 
 # Śrī Śrī Ṣaḍ-Gosvāmy-aṣṭakam

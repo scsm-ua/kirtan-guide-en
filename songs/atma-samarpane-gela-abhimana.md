@@ -2,6 +2,7 @@
 page: 196
 first_line: ātma-samarpaṇe gelā abhimāna
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-03
 ---
 
 # Ātma-samarpaṇe

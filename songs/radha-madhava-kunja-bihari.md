@@ -2,6 +2,7 @@
 page: 243
 first_line: (jaya) rādhā-mādhava (jaya) kuñja-bihārī
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-03
 ---
 
 # Jaya Rādhā-Mādhava

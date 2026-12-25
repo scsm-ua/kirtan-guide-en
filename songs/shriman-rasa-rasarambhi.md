@@ -2,6 +2,7 @@
 page: 21
 author: Śrīla Rūpa Goswāmī
 first_line: śrīmān rāsa-rasārambhī
+lastmod: 2024-02-16
 ---
 
 # Śrī-Śrī-Guru-Gaurāṅga-Rādhā-Gopīnāthjīu

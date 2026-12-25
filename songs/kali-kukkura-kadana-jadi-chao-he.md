@@ -2,6 +2,7 @@
 page: 48
 first_line: kali-kukkura-kadana jadi chāo he
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2026-11-01
 ---
 
 # Prabhāti Gīti

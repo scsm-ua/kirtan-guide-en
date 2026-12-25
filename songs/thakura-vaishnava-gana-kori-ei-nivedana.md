@@ -2,6 +2,7 @@
 page: 64
 first_line: ṭhākura vaiṣṇava-gaṇa kori ei nivedana
 author: Śrīla Narottam Dās Ṭhākur
+lastmod: 2024-02-04
 ---
 
 # Ṭhākura-vaiṣṇava-gaṇa

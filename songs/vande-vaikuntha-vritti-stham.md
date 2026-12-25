@@ -2,6 +2,7 @@
 page: 10
 author: Śrīla Bhakti Sudhīr Goswāmī Mahārāj
 first_line: vande vaikuṇṭha-vṛtti-stham
+lastmod: 2024-02-04
 ---
 
 # Śrīla Bhakti Bimal Avadhūt Mahārāj

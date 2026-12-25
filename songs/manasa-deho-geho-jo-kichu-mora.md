@@ -2,6 +2,7 @@
 page: 170
 first_line: mānasa, deho, geho, jo kichū mora
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-07
 ---
 
 # Mānasa Deho Geho

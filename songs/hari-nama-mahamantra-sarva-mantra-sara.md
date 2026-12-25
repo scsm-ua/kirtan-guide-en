@@ -2,6 +2,7 @@
 page: 29
 author: Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj
 first_line: hari-nāma mahāmantra sarva-mantra-sāra
+lastmod: 2026-11-01
 ---
 
 # Daśa-vidha Nāmāparādha

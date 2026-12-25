@@ -2,6 +2,7 @@
 page: 11
 author: Śrīla Bhakti Sudhīr Goswāmī Mahārāj
 first_line: goswāminaṁ sudhīrākhyam
+lastmod: 2024-02-03
 ---
 
 # Śrīla Bhakti Sudhīr Goswāmī Mahārāj

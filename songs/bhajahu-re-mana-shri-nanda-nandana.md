@@ -2,6 +2,7 @@
 page: 169
 first_line: bhajahu̐ re mana śrī-nanda-nandana
 author: Śrīla Govinda Dās Kavirāj
+lastmod: 2025-07-14
 ---
 
 # Bhajahu̐ Re Mana

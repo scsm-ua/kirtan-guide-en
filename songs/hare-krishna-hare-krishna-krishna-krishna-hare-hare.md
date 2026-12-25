@@ -2,6 +2,7 @@
 page: 28
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 first_line: hare kṛṣṇa hare kṛṣṇa kṛṣṇa kṛṣṇa hare hare
+lastmod: 2024-02-04
 ---
 
 # Hare Krishna mahāmantra

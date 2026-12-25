@@ -2,6 +2,7 @@
 page: 86
 first_line: sujanārvuda-rādhita-pāda-yugaṁ
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
+lastmod: 2026-07-25
 ---
 
 # Śrī Śrī Prabhupāda-padma

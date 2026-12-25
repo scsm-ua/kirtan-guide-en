@@ -2,6 +2,7 @@
 page: 268
 first_line: pralaya-payodhi-jale dhṛtavān asi vedaṁ
 author: Śrīla Jayadeva Goswāmī
+lastmod: 2024-02-11
 ---
 
 # Śrī Daśāvatār-stotram

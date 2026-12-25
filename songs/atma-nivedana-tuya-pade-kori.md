@@ -2,6 +2,7 @@
 page: 186
 first_line: ātma-nivedana, tuyā pade kori
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-03
 ---
 
 # Ātma-nivedana

@@ -2,6 +2,7 @@
 page: 336
 author: Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj
 first_line: samudra-sambhavā gābhī surabhī āpana
+lastmod: 2025-07-14
 ---
 
 # Śrī Govinda Kuṇḍa Māhātmya

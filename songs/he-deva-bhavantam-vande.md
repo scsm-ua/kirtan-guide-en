@@ -2,6 +2,7 @@
 page: 242
 first_line: he deva bhavantaṁ vande
 author: Śrīla Rūpa Goswāmī
+lastmod: 2024-02-03
 ---
 
 # He deva bhavantaṁ vande

@@ -2,6 +2,7 @@
 page: 254
 first_line: jaya śrīla mahārāja charaṇāravinda
 author: Śrīpād Bhakti Ānanda Sāgar Mahārāj
+lastmod: 2024-02-10
 ---
 
 # Āchārya-charaṇa-vandana

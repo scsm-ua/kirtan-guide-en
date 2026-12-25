@@ -2,6 +2,7 @@
 page: 226
 first_line: aparādha-phole mama
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2026-04-07
 ---
 
 # Śrī Śikṣāṣṭakam

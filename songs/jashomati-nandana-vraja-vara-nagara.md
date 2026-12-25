@@ -2,6 +2,7 @@
 page: 49
 first_line: jaśomatī-nandana vraja-vara nāgara
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2026-11-01
 ---
 
 # Śrī Nām-kīrtan

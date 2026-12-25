@@ -2,6 +2,7 @@
 page: 238
 first_line: rādhā-bhajane jodi moti nāhi bhelā
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-09
 ---
 
 # Śrī Rādhāṣṭaka

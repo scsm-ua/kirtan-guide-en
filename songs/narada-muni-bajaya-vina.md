@@ -2,6 +2,7 @@
 page: 160
 first_line: nārada muni, bājāya vīṇā
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-07
 ---
 
 # Śrī Nāmāṣṭakam 8

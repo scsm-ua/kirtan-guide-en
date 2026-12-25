@@ -2,6 +2,7 @@
 page: 60
 first_line: bhaja re bhaja re āmār mana ati manda
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-04
 ---
 
 # Bhajan-gīti

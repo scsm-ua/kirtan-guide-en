@@ -2,6 +2,7 @@
 page: 40
 first_line: jaya guru mahārāja karuṇā-sāgara
 author: Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj
+lastmod: 2024-02-16
 ---
 
 # Śrī Śrī Nitāi-Chaitanya-Ārati

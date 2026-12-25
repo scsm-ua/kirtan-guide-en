@@ -2,6 +2,7 @@
 page: 329
 first_line: guru-rūpa-virājita-nanda-sutaṁ
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
+lastmod: 2024-02-04
 ---
 
 # Śrī Gaurahari-Kusuma-Stavāṣṭakam

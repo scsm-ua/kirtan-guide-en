@@ -2,6 +2,7 @@
 page: 262
 first_line: jayare jayare jaya paramahaṁsa mahāśaya
 author: Gopāl Govinda Mahanta
+lastmod: 2024-02-03
 ---
 
 # Āchārya vandana

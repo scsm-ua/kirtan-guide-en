@@ -2,6 +2,7 @@
 page: 303
 first_line: hā hā bhaktivinoda-ṭhakkura! guroḥ!
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
+lastmod: 2024-02-11
 ---
 
 # Śrīmad Bhakti Vinod-viraha Daśakam

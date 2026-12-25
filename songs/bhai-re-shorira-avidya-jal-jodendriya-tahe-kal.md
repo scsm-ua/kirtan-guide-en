@@ -2,6 +2,7 @@
 page: 72
 first_line: bhāi-re! śorīra avidyā-jāl, joḍendriya tāhe kāl
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2026-11-01
 ---
 
 # Śrī Prasāda-sevāya Gīti

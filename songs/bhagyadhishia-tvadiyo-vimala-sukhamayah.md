@@ -2,6 +2,7 @@
 page: 338
 first_line: bhāgyādhīśa! tvadīyo vimala-sukhamayaḥ
 author: Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj
+lastmod: 2024-02-10
 ---
 
 # Śrī Guru-Praśastiḥ
