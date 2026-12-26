@@ -2,6 +2,7 @@
 page: 15
 first_line: namo gaurakiśorāya bhaktāvadhūta mūrtaye
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
+lastmod: 2024-02-03
 ---
 
 # Śrīla Gaura Kiśora Dās Bābājī Mahārāj

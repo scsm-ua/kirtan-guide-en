@@ -6,6 +6,7 @@ styles:
   verses:
     inline:
       bold: false
+lastmod: 2026-11-01
 ---
 
 # Śrī Śrī

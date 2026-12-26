@@ -2,6 +2,7 @@
 page: 82
 first_line: śrī kṛṣṇa chaitanya prabhu dayā kara more
 author: Śrīla Narottam Dās Ṭhākur
+lastmod: 2026-11-01
 ---
 
 # Sāvaraṇa-Śrī-Gaura-pāda-padme

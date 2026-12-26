@@ -2,6 +2,7 @@
 page: 62
 first_line: vibhāvarī śeṣa, āloka-praveśa
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-05
 ---
 
 # Vibhāvarī Śeṣa

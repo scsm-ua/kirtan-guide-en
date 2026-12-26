@@ -2,6 +2,7 @@
 page: 342
 first_line: nava-nalina-gañjitaṁ kusuma-dala
 author: Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj
+lastmod: 2024-02-17
 ---
 
 # Praṇati-Pañchakam

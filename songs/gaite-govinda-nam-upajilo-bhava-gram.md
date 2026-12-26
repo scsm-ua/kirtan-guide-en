@@ -2,6 +2,7 @@
 page: 230
 first_line: gāite ‘govinda’-nām, upajilo bhāva-grām
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-09
 ---
 
 # Śrī Śikṣāṣṭakam

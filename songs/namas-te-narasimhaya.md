@@ -2,6 +2,7 @@
 page: 271
 author: Śrīla Jayadeva Goswāmī
 first_line: namas te narasiṁhāya
+lastmod: 2024-05-26
 ---
 
 # Śrī Nṛsiṁha Praṇām

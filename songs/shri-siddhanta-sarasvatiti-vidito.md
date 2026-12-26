@@ -2,6 +2,7 @@
 page: 14
 first_line: śrī-siddhānta-sarasvatīti vidito
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
+lastmod: 2024-02-03
 ---
 
 # Bhagavān Śrīla Bhakti Siddhānta Saraswatī Ṭhākur

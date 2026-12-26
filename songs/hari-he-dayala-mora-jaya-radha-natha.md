@@ -2,6 +2,7 @@
 page: 195
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: hari he dayāla mora jaya rādhā-nātha
+lastmod: 2024-02-03
 ---
 
 # Dainya O Prapatti

@@ -2,6 +2,7 @@
 page: 260
 first_line: bhayabhañjana jayaśaṁsana
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
+lastmod: 2025-07-14
 ---
 
 # Śrī Dayita Dās

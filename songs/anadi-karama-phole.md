@@ -2,6 +2,7 @@
 page: 224
 first_line: anādi karama-phole
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2026-04-07
 ---
 
 # Śrī Śikṣāṣṭakam

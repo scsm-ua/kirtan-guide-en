@@ -2,6 +2,7 @@
 page: 56
 first_line: saṁsāra-dāvānala-līḍha-loka
 author: Śrīla Viśvanāth Chakravartī Ṭhākur
+lastmod: 2024-05-08
 ---
 
 # Śrī Śrī Gurvāṣṭaka

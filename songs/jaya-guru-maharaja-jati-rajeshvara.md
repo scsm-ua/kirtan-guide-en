@@ -2,6 +2,7 @@
 page: 45
 first_line: jaya ‘guru-mahārāja’ jati-rājeśvara
 author: Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj
+lastmod: 2025-04-07
 ---
 
 # Śrī Guru Ārati-stuti

@@ -2,6 +2,7 @@
 page: 134
 first_line: gaurāṅgera duṭi pada, jār dhana sampada
 author: Śrīla Narottam Dās Ṭhākur
+lastmod: 2024-02-06
 ---
 
 # Sāvaraṇa-Śrī-Gaura-mahimā

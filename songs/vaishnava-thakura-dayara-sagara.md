@@ -2,6 +2,7 @@
 page: 84
 first_line: (ohe) vaiṣṇava ṭhākura, dayāra sāgara
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2026-11-01
 ---
 
 # Śrī Vaiṣṇava-mahimā-gīti

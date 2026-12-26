@@ -2,6 +2,7 @@
 page: 252
 first_line: śrita-kamalā-kuchha-maṇḍala dhṛta
 author: Śrīla Jayadeva Goswāmī
+lastmod: 2024-02-04
 ---
 
 # Śrita Kamalā

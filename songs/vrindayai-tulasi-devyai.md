@@ -2,6 +2,7 @@
 page: 22
 no-author: 1
 first_line: vṛndāyai tulasī-devyai
+lastmod: 2026-11-01
 ---
 
 # Vṛndāyai tulasī-devyai

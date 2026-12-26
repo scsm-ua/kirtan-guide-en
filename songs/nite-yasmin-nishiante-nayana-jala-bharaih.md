@@ -2,6 +2,7 @@
 page: 311
 first_line: nīte yasmin niśānte nayana-jala-bharaiḥ
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
+lastmod: 2024-02-10
 ---
 
 # Śrī Śrī Dayita Dās Daśakam

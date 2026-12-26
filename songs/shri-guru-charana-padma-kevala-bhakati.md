@@ -2,6 +2,7 @@
 page: 80
 first_line: śrī guru charaṇa-padma, kevala-bhakati
 author: Śrīla Narottam Dās Ṭhākur
+lastmod: 2024-02-16
 ---
 
 # Śrī Guru-vaiṣṇava

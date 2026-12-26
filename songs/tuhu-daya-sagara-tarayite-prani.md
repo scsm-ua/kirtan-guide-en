@@ -2,6 +2,7 @@
 page: 218
 first_line: tuhu̐ dayā-sāgara tārayite prāṇī
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2026-04-07
 ---
 
 # Śrī Śikṣāṣṭakam

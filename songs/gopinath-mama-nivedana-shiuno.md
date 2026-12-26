@@ -2,6 +2,7 @@
 page: 200
 first_line: gopīnāth, mama nivedana śuno
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-03
 ---
 
 # Nivedana

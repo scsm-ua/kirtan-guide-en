@@ -2,6 +2,7 @@
 page: 244
 first_line: jaya jaya rādhā-kṛṣṇa jugala-milan
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-03
 ---
 
 # Śrī Jugala-ārati

@@ -2,6 +2,7 @@
 page: 272
 first_line: namāmīśvaraṁ sachchidānanda rūpaṁ
 author: Śrī Satyavrat Muni
+lastmod: 2025-10-09
 ---
 
 # Śrī Śrī Dāmodarāṣṭakam

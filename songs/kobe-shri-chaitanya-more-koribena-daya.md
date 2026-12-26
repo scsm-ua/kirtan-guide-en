@@ -2,6 +2,7 @@
 page: 77
 first_line: kobe śrī chaitanya more-koribena dayā
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-03
 ---
 
 # Dainya Prārthanā Gīti

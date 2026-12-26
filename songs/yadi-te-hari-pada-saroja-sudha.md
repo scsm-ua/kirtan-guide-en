@@ -2,6 +2,7 @@
 page: 150
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: yadi te hari-pāda-saroja-sudhā
+lastmod: 2024-02-16
 ---
 
 # Śrī Godrumachandra-bhajanopadeśa

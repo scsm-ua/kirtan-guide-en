@@ -2,6 +2,7 @@
 page: 256
 first_line: kṛṣṇa hoite chatur-mukha
 author: Śrīla Bhakti Siddhānta Saraswatī Ṭhākur
+lastmod: 2026-02-08
 ---
 
 # Śrī Guru-paramparā

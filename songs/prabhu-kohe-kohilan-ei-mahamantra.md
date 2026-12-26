@@ -2,6 +2,7 @@
 page: 299
 first_line: prabhu kohe—kohilaṅ ei mahāmantra
 author: Śrīla Vṛndāvan Dās Ṭhākur
+lastmod: 2025-07-14
 ---
 
 # Prabhu kohe

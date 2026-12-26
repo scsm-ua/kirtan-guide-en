@@ -2,6 +2,7 @@
 page: 190
 first_line: tumi sarveśvareśvara, vrajendra-kumāra!
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-03
 ---
 
 # Tumi sarveśvareśvara

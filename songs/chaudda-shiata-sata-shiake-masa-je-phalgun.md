@@ -2,6 +2,7 @@
 page: 290
 first_line: chaudda-śata sāta-śake māsa je phālgun
 author: Śrīla Kṛṣṇadās Kavirāj Goswāmī
+lastmod: 2024-02-10
 ---
 
 # Śrī Gaura Purṇīmā

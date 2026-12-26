@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "commits": {
+    "02ea133ffa0232903907998a1714052a4da23629": {
+      "date": "2024-02-03",
+      "subject": "fix vandanam",
+      "files": [
+        "songs/goswaminam-sudhirakhyam.md"
+      ]
+    },
+    "0c56fc8037e0b33619e82d25c034cfee3f25592b": {
+      "date": "2026-01-02",
+      "subject": "Using songbook parsing lib (#48)",
+      "files": [
+        "songs/samudra-sambhava-gabhi-surabhi-apana.md"
+      ]
+    },
+    "175a870c532346995350db0ade3049a3b0adcf40": {
+      "date": "2024-02-07",
+      "subject": "fix new lines",
+      "files": [
+        "songs/amara-jivana-sada-pape-rata.md",
+        "songs/aruna-basane-sonara-suraja.md",
+        "songs/atma-nivedana-tuya-pade-kori.md",
+        "songs/atma-samarpane-gela-abhimana.md",
+        "songs/durlabha-manava-janma-labhiya-samsare.md",
+        "songs/e-ghora-samsare-podiya-manava.md",
+        "songs/ei-vara-karuna-kara-vaishnava-gosani.md",
+        "songs/emona-durmati-samsara-bhitore.md",
+        "songs/gauranga-bolite-hobe-pulaka-shorira.md",
+        "songs/gopinath-amara-upaya-nai.md",
+        "songs/gopinath-ghuchao-samsara-jvala.md",
+        "songs/gopinath-mama-nivedana-shiuno.md",
+        "songs/hari-hari-biphole-janama-goyainu.md",
+        "songs/hari-he-dayala-mora-jaya-radha-natha.md",
+        "songs/hari-he-prapanche-podiya-agati-hoiya.md",
+        "songs/jadi-gaura-na-hoto-tobe-ki-hoito.md",
+        "songs/ke-jabi-ke-jabi-bhai-bhava-sindhu-para.md",
+        "songs/ki-jani-ki-bale-tomara-dhamete.md",
+        "songs/ki-rupe-paibo-seva-mui-durachara.md",
+        "songs/ohe-harinam-tava-mahima-apara.md",
+        "songs/sarvasva-tomara-charane-sanpiya.md",
+        "songs/thakura-vaishnava-pada-avanira.md",
+        "songs/tumi-sarveshvareshvara-vrajendra-kumara.md",
+        "songs/vimala-hemajin-tanu-anupama-re.md"
+      ]
+    },
+    "205f3ed44a7f0a37c05395e116e2a89cb9c2ddfe": {
+      "date": "2024-02-06",
+      "subject": "fix new lines",
+      "files": [
+        "songs/akrodha-paramananda.md",
+        "songs/avatara-sara-gora-avatara.md",
+        "songs/dayal-nitai-chaitanya-bole-nach-re.md",
+        "songs/dhana-mora-nityananda-pati-mora.md",
+        "songs/gaura-pahu-na-bhajiya-mainu.md",
+        "songs/jayare-jayare-jaya-gaura-sarasvati.md",
+        "songs/kali-ghora-timire-garasala-jagajana.md",
+        "songs/kobe-gaura-vane-suradhuni-tate.md",
+        "songs/kobe-shri-chaitanya-more-koribena-daya.md",
+        "songs/namo-namah-tulasi-maharani.md",
+        "songs/nitai-gunamani-amara-nitai-gunamani.md",
+        "songs/parama-karuna-pahu-dui-jana.md"
+      ]
+    },
+    "3a5da632c0819bb0078aa62ca9828e9865c61885": {
+      "date": "2024-05-14",
+      "subject": "add audio from Bhakti Lalita Devi soundcloud",
+      "files": [
+        "songs/atma-samarpane-gela-abhimana.md",
+        "songs/bhaja-re-bhaja-re-amar-mana-ati-manda.md",
+        "songs/gaite-govinda-nam-upajilo-bhava-gram.md",
+        "songs/gaurangera-duti-pada-jar-dhana-sampada.md",
+        "songs/hare-krishna-hare-krishna-krishna-krishna-hare-hare.md",
+        "songs/hari-haraye-namah-krishna-yadavaya-namah.md",
+        "songs/he-deva-bhavantam-vande.md",
+        "songs/kobe-hobe-bolo-se-dina-amar.md",
+        "songs/narada-muni-bajaya-vina.md",
+        "songs/radhe-jaya-jaya-madhava-dayite.md",
+        "songs/sakhi-go-kemote-dhoribo-paran.md",
+        "songs/samsara-davanala-lidha-loka.md",
+        "songs/shrita-kamala-kuchha-mandala-dhrita.md",
+        "songs/thakura-vaishnava-gana-kori-ei-nivedana.md"
+      ]
+    },
+    "3abdb65e0f0e21245e04c9cbe04d06e68ba9e3e4": {
+      "date": "2026-11-01",
+      "subject": "Refactor/schema (#51)",
+      "files": [
+        "songs/amara-jivana-sada-pape-rata.md",
+        "songs/anadi-karama-phole.md",
+        "songs/aparadha-phole-mama.md",
+        "songs/atma-samarpane-gela-abhimana.md",
+        "songs/bhaja-re-bhaja-re-amar-mana-ati-manda.md",
+        "songs/bhajahu-re-mana-shri-nanda-nandana.md",
+        "songs/bondhu-gon-shiunoho-vachana-mora.md",
+        "songs/gaite-gaite-nama-ki-doshia-hoilo.md",
+        "songs/gaite-govinda-nam-upajilo-bhava-gram.md",
+        "songs/gaurangera-duti-pada-jar-dhana-sampada.md",
+        "songs/hare-krishna-hare-krishna-krishna-krishna-hare-hare.md",
+        "songs/hari-haraye-namah-krishna-yadavaya-namah.md",
+        "songs/he-deva-bhavantam-vande.md",
+        "songs/kobe-hobe-bolo-se-dina-amar.md",
+        "songs/mayura-mukuta-pitambara-dhari.md",
+        "songs/namamishvaram-sachchidananda-rupam.md",
+        "songs/namas-te-narasimhaya.md",
+        "songs/narada-muni-bajaya-vina.md",
+        "songs/nija-pati-bhuja-danda-chchhatra-bhavam.md",
+        "songs/pita-varana-kali-pavana-gora.md",
+        "songs/prabhu-kohe-kohilan-ei-mahamantra.md",
+        "songs/prabhu-tava-pada-juge-mora-nivedana.md",
+        "songs/radha-madhava-kunja-bihari.md",
+        "songs/radhe-jaya-jaya-madhava-dayite.md",
+        "songs/sakhi-go-kemote-dhoribo-paran.md",
+        "songs/samsara-davanala-lidha-loka.md",
+        "songs/shri-krishna-kirtane-jodi-manasa-tohara.md",
+        "songs/shrita-kamala-kuchha-mandala-dhrita.md",
+        "songs/thakura-vaishnava-gana-kori-ei-nivedana.md",
+        "songs/tuhu-daya-sagara-tarayite-prani.md",
+        "songs/vande-ham-shri-guroh-shri-yuta-pada-kamalam.md",
+        "songs/yadi-te-hari-pada-saroja-sudha.md"
+      ]
+    },
+    "4489dba852b538ba8ce7d057b01f257eb3ccf598": {
+      "date": "2025-10-26",
+      "subject": "Update jaya-sa-parikara.md: fix newlines",
+      "files": [
+        "songs/jaya-sa-parikara.md"
+      ]
+    },
+    "56c26c69d8bad16d368ffa712f6ee99661b79b9a": {
+      "date": "2024-02-10",
+      "subject": "fix new lines",
+      "files": [
+        "songs/jaya-yashoda-nandana-krishna-gopala-govinda.md",
+        "songs/jayare-jayare-jaya-paramahamsa-mahashiaya.md",
+        "songs/nagara-bhramiya-amara-gaura-elo-ghore.md",
+        "songs/shiuddha-bhakata-charana-renu.md",
+        "songs/shrita-kamala-kuchha-mandala-dhrita.md"
+      ]
+    },
+    "5ea7877f2d7e59cb838efa82c9aca84ab12ae0b2": {
+      "date": "2024-02-16",
+      "subject": "refactor markup subtitle",
+      "files": [
+        "songs/akrodha-paramananda.md",
+        "songs/amara-jivana-sada-pape-rata.md",
+        "songs/anya-abhilasha-chadi-jniana-karma-parihari.md",
+        "songs/aruna-basane-sonara-suraja.md",
+        "songs/atma-nivedana-tuya-pade-kori.md",
+        "songs/atma-samarpane-gela-abhimana.md",
+        "songs/avatara-sara-gora-avatara.md",
+        "songs/bhagyadhishia-tvadiyo-vimala-sukhamayah.md",
+        "songs/bhaja-bhakata-vatsala-shri-gaurahari.md",
+        "songs/bhaja-re-bhaja-re-amar-mana-ati-manda.md",
+        "songs/chaudda-shiata-sata-shiake-masa-je-phalgun.md",
+        "songs/dayal-nitai-chaitanya-bole-nach-re.md",
+        "songs/devadidevam-ahibhushanam-indukashiam.md",
+        "songs/dhana-mora-nityananda-pati-mora.md",
+        "songs/durlabha-manava-janma-labhiya-samsare.md",
+        "songs/dushta-mana-tumi-kisera-vaishnava.md",
+        "songs/e-ghora-samsare-podiya-manava.md",
+        "songs/ei-vara-karuna-kara-vaishnava-gosani.md",
+        "songs/emona-durmati-samsara-bhitore.md",
+        "songs/emona-gauranga-bine-nahi-ara.md",
+        "songs/gaite-govinda-nam-upajilo-bhava-gram.md",
+        "songs/gaura-pahu-na-bhajiya-mainu.md",
+        "songs/gaura-vrajashritashieshair-vaishnavair-vandya-vigraham.md",
+        "songs/gauranga-bolite-hobe-pulaka-shorira.md",
+        "songs/gaurangera-duti-pada-jar-dhana-sampada.md",
+        "songs/gay-gora-madhur-svare.md",
+        "songs/gopinath-amara-upaya-nai.md",
+        "songs/gopinath-ghuchao-samsara-jvala.md",
+        "songs/gopinath-mama-nivedana-shiuno.md",
+        "songs/guru-rupa-virajita-nanda-sutam.md",
+        "songs/gurudeva-kripa-bindu-diya-kara-ei-dase.md",
+        "songs/ha-ha-bhaktivinoda-thakkura-guroh.md",
+        "songs/hare-krishna-hare-krishna-krishna-krishna-hare-hare.md",
+        "songs/hari-haraye-namah-krishna-yadavaya-namah.md",
+        "songs/hari-hari-biphole-janama-goyainu.md",
+        "songs/hari-he-prapanche-podiya-agati-hoiya.md",
+        "songs/he-deva-bhavantam-vande.md",
+        "songs/jadi-gaura-na-hoto-tobe-ki-hoito.md",
+        "songs/jaya-jaya-gaurachander-arotiko-shobha.md",
+        "songs/jaya-jaya-radha-krishna-jugala-milan.md",
+        "songs/jaya-shrila-maharaja-charanaravinda.md",
+        "songs/jaya-yashoda-nandana-krishna-gopala-govinda.md",
+        "songs/jayare-jayare-jaya-gaura-sarasvati.md",
+        "songs/jayare-jayare-jaya-paramahamsa-mahashiaya.md",
+        "songs/je-anilo-prema-dhana-karuna-prachura.md",
+        "songs/jiv-jago-jiv-jago-gaurachanda-bole.md",
+        "songs/kali-ghora-timire-garasala-jagajana.md",
+        "songs/ke-jabi-ke-jabi-bhai-bhava-sindhu-para.md",
+        "songs/ki-jani-ki-bale-tomara-dhamete.md",
+        "songs/ki-rupe-paibo-seva-mui-durachara.md",
+        "songs/kobe-gaura-vane-suradhuni-tate.md",
+        "songs/kobe-hobe-bolo-se-dina-amar.md",
+        "songs/kobe-shri-chaitanya-more-koribena-daya.md",
+        "songs/kripa-kara-vaishnava-thakura.md",
+        "songs/krishnotkirtana-gana-nartana-parau.md",
+        "songs/manasa-deho-geho-jo-kichu-mora.md",
+        "songs/mayura-mukuta-pitambara-dhari.md",
+        "songs/nadiya-nagare-nitai-neche-neche-gay-re.md",
+        "songs/namah-om-vishnupadaya-krishna.md",
+        "songs/namo-gaurakishoraya-bhaktavadhuta-murtaye.md",
+        "songs/namo-namah-tulasi-maharani.md",
+        "songs/narada-muni-bajaya-vina.md",
+        "songs/naumi-shri-gurupadabjam.md",
+        "songs/nija-pati-bhuja-danda-chchhatra-bhavam.md",
+        "songs/nitai-gunamani-amara-nitai-gunamani.md",
+        "songs/nitai-pada-kamala-koti-chandra-sushitala.md",
+        "songs/nite-yasmin-nishiante-nayana-jala-bharaih.md",
+        "songs/ohe-harinam-tava-mahima-apara.md",
+        "songs/parama-karuna-pahu-dui-jana.md",
+        "songs/pralaya-payodhi-jale-dhritavan-asi-vedam.md",
+        "songs/radha-bhajane-jodi-moti-nahi-bhela.md",
+        "songs/radha-krishna-bol-bol-bolo-re-sobai.md",
+        "songs/radha-krishna-prana-mora-jugala-kishora.md",
+        "songs/radha-madhava-kunja-bihari.md",
+        "songs/radhakundatata-kunjakutira.md",
+        "songs/radhe-jaya-jaya-madhava-dayite.md",
+        "songs/radhika-charana-padma-sakala-shreyera.md",
+        "songs/sakhi-go-kemote-dhoribo-paran.md",
+        "songs/sarvasva-tomara-charane-sanpiya.md",
+        "songs/shiuddha-bhakata-charana-renu.md",
+        "songs/shiuno-he-rasika-jon-krishna-guna-aganon.md",
+        "songs/shri-siddhanta-sarasvatiti-vidito.md",
+        "songs/shri-svarupa-raya-rupa-jiva-bhava.md",
+        "songs/shrimach-chaitanyapadau-chara.md",
+        "songs/shrita-kamala-kuchha-mandala-dhrita.md",
+        "songs/tatala-saikate-vari-bindu-sama.md",
+        "songs/thakura-vaishnava-gana-kori-ei-nivedana.md",
+        "songs/thakura-vaishnava-pada-avanira.md",
+        "songs/tumi-sarveshvareshvara-vrajendra-kumara.md",
+        "songs/udilo-aruna-puraba-bhage.md",
+        "songs/vande-bhaktivinodam-shri-gaura-shiakti-svarupakam.md",
+        "songs/vibhavari-shiesha-aloka-praveshia.md",
+        "songs/vimala-hemajin-tanu-anupama-re.md",
+        "songs/virajar-pare-shiuddha-paravyoma-dham.md",
+        "songs/yoga-pithopari-sthita-ashta-sakhi-subeshtita.md"
+      ]
+    },
+    "607da501c1f00a49eea6165587e59c2830b9899f": {
+      "date": "2024-05-06",
+      "subject": "emona-durmati-samsara-bhitore: fix spacing",
+      "files": [
+        "songs/emona-durmati-samsara-bhitore.md"
+      ]
+    },
+    "689cd4b64aea95dafb534939cbfaecc34dbf47cd": {
+      "date": "2026-02-07",
+      "subject": "Update krishnotkirtana-gana-nartana-parau.md",
+      "files": [
+        "songs/krishnotkirtana-gana-nartana-parau.md"
+      ]
+    },
+    "9a91dab0ade52e2b7648afe22213e9a76065a303": {
+      "date": "2025-02-02",
+      "subject": "Update thakura-vaishnava-gana-kori-ei-nivedana.md: fix whitespace",
+      "files": [
+        "songs/thakura-vaishnava-gana-kori-ei-nivedana.md"
+      ]
+    },
+    "a18e8b2d7101bb4023b9999aece7a130ff798468": {
+      "date": "2024-07-31",
+      "subject": "Update yadi-te-hari-pada-saroja-sudha.md - sound",
+      "files": [
+        "songs/yadi-te-hari-pada-saroja-sudha.md"
+      ]
+    },
+    "a2006844d58a508706af1e7c5010853d625e4fda": {
+      "date": "2024-02-05",
+      "subject": "fix new lines",
+      "files": [
+        "songs/bhaja-bhakata-vatsala-shri-gaurahari.md",
+        "songs/bhaja-re-bhaja-re-amar-mana-ati-manda.md",
+        "songs/gurudeva-kripa-bindu-diya-kara-ei-dase.md",
+        "songs/hari-haraye-namah-krishna-yadavaya-namah.md",
+        "songs/jayare-jayare-jaya-gaura-sarasvati.md",
+        "songs/mahaprasade-govinde-nama-brahmani.md",
+        "songs/thakura-vaishnava-gana-kori-ei-nivedana.md"
+      ]
+    },
+    "abd8f735f50d06b8204dfd2e4d5711fcf391622d": {
+      "date": "2024-02-10",
+      "subject": "fix new lines",
+      "files": [
+        "songs/guru-rupa-virajita-nanda-sutam.md"
+      ]
+    },
+    "bc51efc749d1ad503ba5a412e22dbdb1e457526a": {
+      "date": "2025-11-11",
+      "subject": "add multiple audio",
+      "files": [
+        "songs/amara-jivana-sada-pape-rata.md",
+        "songs/hare-krishna-hare-krishna-krishna-krishna-hare-hare.md",
+        "songs/mayura-mukuta-pitambara-dhari.md",
+        "songs/nija-pati-bhuja-danda-chchhatra-bhavam.md",
+        "songs/prabhu-kohe-kohilan-ei-mahamantra.md"
+      ]
+    },
+    "cb0cda604353435e57c9397f6ef9e4e5a4ccd3f4": {
+      "date": "2024-02-12",
+      "subject": "fix indents",
+      "files": [
+        "songs/vibhavari-shiesha-aloka-praveshia.md"
+      ]
+    },
+    "da17dcfe3fef33d807ce64544fb4af02c2eec6bb": {
+      "date": "2024-02-09",
+      "subject": "fix new lines",
+      "files": [
+        "songs/he-deva-bhavantam-vande.md",
+        "songs/jaya-jaya-radha-krishna-jugala-milan.md",
+        "songs/mayura-mukuta-pitambara-dhari.md",
+        "songs/radha-krishna-prana-mora-jugala-kishora.md",
+        "songs/radha-madhava-kunja-bihari.md",
+        "songs/radhe-jaya-jaya-madhava-dayite.md",
+        "songs/radhika-charana-padma-sakala-shreyera.md",
+        "songs/shiuno-he-rasika-jon-krishna-guna-aganon.md"
+      ]
+    },
+    "e1fedfaeb47d20b8320aa28ee5f867517f93e6ca": {
+      "date": "2025-10-26",
+      "subject": "Update jaya-sa-parikara.md: fix newlines",
+      "files": [
+        "songs/jaya-sa-parikara.md"
+      ]
+    },
+    "ef0604a20da745c01e0975a1b74bb2ec97218aa2": {
+      "date": "2024-02-03",
+      "subject": "fix pranam",
+      "files": [
+        "songs/sakala-vaishnava-pade-mora-namaskara.md"
+      ]
+    },
+    "fe8705a39ee1e560ecd46e89ded3b91a4e5d5db8": {
+      "date": "2024-02-16",
+      "subject": "add page numbers",
+      "files": [
+        "songs/aruna-basane-sonara-suraja.md"
+      ]
+    }
+  }
+}

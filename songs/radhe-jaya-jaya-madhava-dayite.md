@@ -2,6 +2,7 @@
 page: 241
 first_line: rādhe jaya jaya mādhava-dayite
 author: Śrīla Rūpa Goswāmī
+lastmod: 2024-01-28
 ---
 
 # Śrī Rādhikā-stava

@@ -2,6 +2,7 @@
 page: 159
 first_line: kṛpa kara’ vaiṣṇava ṭhākura
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-07
 ---
 
 # Prārthanā Lalasāmayi

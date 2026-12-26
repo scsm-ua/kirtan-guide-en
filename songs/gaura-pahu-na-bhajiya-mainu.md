@@ -2,6 +2,7 @@
 page: 135
 first_line: gaurā pahu̐ nā bhajiyā mainu
 author: Śrīla Narottam Dās Ṭhākur
+lastmod: 2024-02-03
 ---
 
 # Gaurā Pahu̐

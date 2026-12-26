@@ -2,6 +2,7 @@
 page: 250
 first_line: śuno, he rasika jon kṛṣṇa guṇa agaṇon
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-04
 ---
 
 # Guṇa-Kīrtan

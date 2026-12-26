@@ -2,6 +2,7 @@
 page: 231
 first_line: sakhi go kemote dhoribo parāṇ
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-02-09
 ---
 
 # Śrī Śikṣāṣṭakam

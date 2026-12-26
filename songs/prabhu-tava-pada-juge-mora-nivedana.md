@@ -2,6 +2,7 @@
 page: 222
 first_line: prabhu tava pada-juge mora nivedana
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2026-04-07
 ---
 
 # Śrī Śikṣāṣṭakam
